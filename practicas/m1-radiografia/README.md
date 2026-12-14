@@ -26,7 +26,7 @@ Necesita saber **qué prendas hay en cada tienda, por modelo y talla**, para dec
 | Veracidad | **La clave** | Un reparto óptimo calculado sobre un stock equivocado es un mal reparto |
 | Valor | Sí | Más ventas con menos inventario [4][8] |
 
-**Estimación de volumen (nuestra):** 1.000 millones de prendas al año [7] × unas 5 lecturas por prenda (centro logístico, recepción, inventarios y venta; suposición nuestra) = **5.000 millones de lecturas al año**. Con unos 100 bytes por lectura, salen aproximadamente **0,5 TB al año**. A eso se suman **millones de decisiones de envío cada semana** [8].
+**Estimación de volumen (nuestra):** cada prenda pasa entre 5 y 6 semanas en tienda [8]. Con un inventario RFID al día (suposición nuestra), son unas 40 lecturas en tienda más unas 4 de logística, recepción y venta: **unas 45 por prenda**. × 1.000 millones de prendas al año [7] = **45.000 millones de lecturas al año** (unos 120 millones al día). A 100 bytes por lectura, salen unos **4,5 TB al año**, y más si se cuentan las lecturas repetidas de una misma pasada. A eso se suman **millones de decisiones de envío cada semana** [8].
 
 ## 3. Tecnología
 
