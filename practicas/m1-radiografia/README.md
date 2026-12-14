@@ -64,8 +64,7 @@ El valor se crea en el peldaño de la **decisión**: la lectura (dato) se convie
  
 ## Nuestra opinión
  
-Es un buen uso del Big Data: datos fiables (RFID) más buenas decisiones (modelos), con personas que supervisan. Además, reduce el desperdicio, porque la alarma se reutiliza más de 100 veces [7]. Añadiríamos transparencia sobre el cruce con los datos de la app y vigilaríamos que la reposición automática no penalice a las tiendas pequeñas.
- 
+Nos parece un buen uso del Big Data porque empieza por la base: tener datos fiables. Un modelo de reparto muy bueno [8] no sirve si el stock registrado no coincide con el real, y eso es lo que resuelve el RFID. Es un ejemplo claro de que la veracidad importa tanto como el volumen. Añadiríamos controles automáticos de calidad, como alertas cuando el stock leído no cuadra con las ventas. 
 ## Fuentes
  
 1. [Inditex extenderá a 2.000 tiendas este año su tecnología RFID (Modaes, 2016)](https://www.modaes.com/empresas/inditex-extendera-a-2000-tiendas-este-ano-su-tecnologia-rfid-para-perfeccionar-su-operativa)
