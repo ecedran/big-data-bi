@@ -1,6 +1,6 @@
 # Inditex: control de inventario con RFID
  
-**Grupo:** Nombre1, Nombre2, Nombre3, Nombre4
+**Grupo:** NLuis Vasquez, Sergio Serrano, Èric Cedran
  
 > Radiografía de un caso de uso de Big Data · Práctica del Módulo 1
  
